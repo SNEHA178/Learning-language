@@ -1,0 +1,75 @@
+[
+  { "id": 1, "name": "Rice", "price": 70, "category": "Grains" },
+  { "id": 2, "name": "Wheat Flour", "price": 40, "category": "Grains" },
+  { "id": 3, "name": "Maida", "price": 45, "category": "Grains" },
+  { "id": 4, "name": "Ragi Flour", "price": 60, "category": "Grains" },
+
+  { "id": 5, "name": "Milk", "price": 30, "category": "Dairy" },
+  { "id": 6, "name": "Curd", "price": 40, "category": "Dairy" },
+  { "id": 7, "name": "Paneer", "price": 100, "category": "Dairy" },
+  { "id": 8, "name": "Butter", "price": 80, "category": "Dairy" },
+  { "id": 9, "name": "Cheese", "price": 90, "category": "Dairy" },
+
+  { "id": 10, "name": "Eggs", "price": 60, "category": "Poultry" },
+  { "id": 11, "name": "Chicken", "price": 220, "category": "Meat" },
+  { "id": 12, "name": "Fish", "price": 180, "category": "Seafood" },
+
+  { "id": 13, "name": "Sugar", "price": 45, "category": "Grocery" },
+  { "id": 14, "name": "Salt", "price": 20, "category": "Grocery" },
+  { "id": 15, "name": "Oil", "price": 120, "category": "Grocery" },
+  { "id": 16, "name": "Turmeric Powder", "price": 30, "category": "Spices" },
+  { "id": 17, "name": "Chilli Powder", "price": 35, "category": "Spices" },
+  { "id": 18, "name": "Coriander Powder", "price": 40, "category": "Spices" },
+  { "id": 19, "name": "Garam Masala", "price": 60, "category": "Spices" },
+
+  { "id": 20, "name": "Tea Powder", "price": 150, "category": "Beverages" },
+  { "id": 21, "name": "Coffee Powder", "price": 200, "category": "Beverages" },
+  { "id": 22, "name": "Green Tea", "price": 180, "category": "Beverages" },
+  { "id": 23, "name": "Soft Drink", "price": 50, "category": "Beverages" },
+  { "id": 24, "name": "Mineral Water", "price": 20, "category": "Beverages" },
+
+  { "id": 25, "name": "Bread", "price": 35, "category": "Bakery" },
+  { "id": 26, "name": "Buns", "price": 30, "category": "Bakery" },
+  { "id": 27, "name": "Cake", "price": 200, "category": "Bakery" },
+
+  { "id": 28, "name": "Biscuits", "price": 25, "category": "Snacks" },
+  { "id": 29, "name": "Chips", "price": 30, "category": "Snacks" },
+  { "id": 30, "name": "Popcorn", "price": 40, "category": "Snacks" },
+  { "id": 31, "name": "Chocolate", "price": 50, "category": "Snacks" },
+
+  { "id": 32, "name": "Noodles", "price": 40, "category": "Instant Food" },
+  { "id": 33, "name": "Pasta", "price": 70, "category": "Instant Food" },
+  { "id": 34, "name": "Soup Pack", "price": 35, "category": "Instant Food" },
+
+  { "id": 35, "name": "Tomato Ketchup", "price": 70, "category": "Sauces" },
+  { "id": 36, "name": "Chilli Sauce", "price": 65, "category": "Sauces" },
+  { "id": 37, "name": "Soy Sauce", "price": 80, "category": "Sauces" },
+
+  { "id": 38, "name": "Jam", "price": 85, "category": "Spreads" },
+  { "id": 39, "name": "Honey", "price": 150, "category": "Spreads" },
+  { "id": 40, "name": "Peanut Butter", "price": 180, "category": "Spreads" },
+
+  { "id": 41, "name": "Apple", "price": 120, "category": "Fruits" },
+  { "id": 42, "name": "Banana", "price": 60, "category": "Fruits" },
+  { "id": 43, "name": "Orange", "price": 80, "category": "Fruits" },
+  { "id": 44, "name": "Mango", "price": 150, "category": "Fruits" },
+  { "id": 45, "name": "Grapes", "price": 90, "category": "Fruits" },
+
+  { "id": 46, "name": "Potato", "price": 40, "category": "Vegetables" },
+  { "id": 47, "name": "Onion", "price": 35, "category": "Vegetables" },
+  { "id": 48, "name": "Carrot", "price": 50, "category": "Vegetables" },
+  { "id": 49, "name": "Tomato", "price": 45, "category": "Vegetables" },
+  { "id": 50, "name": "Spinach", "price": 25, "category": "Vegetables" },
+  { "id": 51, "name": "Cabbage", "price": 30, "category": "Vegetables" },
+  { "id": 52, "name": "Cauliflower", "price": 55, "category": "Vegetables" },
+
+  { "id": 53, "name": "Detergent Powder", "price": 120, "category": "Household" },
+  { "id": 54, "name": "Dish Wash Liquid", "price": 90, "category": "Household" },
+  { "id": 55, "name": "Hand Wash", "price": 70, "category": "Household" },
+  { "id": 56, "name": "Toothpaste", "price": 85, "category": "Personal Care" },
+  { "id": 57, "name": "Shampoo", "price": 150, "category": "Personal Care" },
+  { "id": 58, "name": "Soap", "price": 40, "category": "Personal Care" },
+
+  { "id": 59, "name": "Ice Cream", "price": 120, "category": "Frozen" },
+  { "id": 60, "name": "Frozen Peas", "price": 80, "category": "Frozen" }
+]
